@@ -1,7 +1,7 @@
 {
  "catalogVersion": 1,
  "parserVersion": 2,
- "fetchedAt": "2026-11-09T11:35:21.580Z",
+ "fetchedAt": "2026-11-16T11:22:07.831Z",
  "sources": [
   "https://www.tltsu.ru/education/institutions"
  ],
@@ -429,7 +429,7 @@
    "departmentId": "institut-masinostroeniia-ximii-i-energetiki/kafedra-ximiceskaia-texnologiia-i-resursosberezenie",
    "level": "Магистратура",
    "code": "18.04.01",
-   "direction": "18.04.01 Химическая технология",
+   "direction": "Химическая технология",
    "profile": "Химия и технология продуктов основного органического и нефтехимического синтеза",
    "form": "Очная",
    "sourceUrl": "https://www.tltsu.ru/education/institutions/institut-masinostroeniia-ximii-i-energetiki/kafedra-ximiceskaia-texnologiia-i-resursosberezenie"
