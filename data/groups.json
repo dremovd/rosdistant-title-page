@@ -1,6 +1,6 @@
 {
  "groupsVersion": 1,
- "fetchedAt": "2026-11-30T13:43:39.915Z",
+ "fetchedAt": "2026-12-07T13:30:38.035Z",
  "sources": [
   "https://its.tltsu.ru/api/groups"
  ],
@@ -156,18 +156,8 @@
    1
   ],
   [
-   "БТа-2500а",
-   "institut-inzenernoi-i-ekologiceskoi-bezopasnosti",
-   1
-  ],
-  [
    "БТа-2600а",
    "institut-inzenernoi-i-ekologiceskoi-bezopasnosti",
-   1
-  ],
-  [
-   "ВКСа-2300а",
-   "institut-kreativnyx-industrii-stroitelstva-i-arxitektury",
    1
   ],
   [
@@ -321,11 +311,6 @@
    2
   ],
   [
-   "ДФОбп-2601а",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
    "ЖУРб-2301а",
    "gumanitarno-pedagogiceskii-institut",
    1
@@ -344,11 +329,6 @@
    "ЖУРб-2601а",
    "gumanitarno-pedagogiceskii-institut",
    1
-  ],
-  [
-   "ЖУРмд-2406а",
-   "gumanitarno-pedagogiceskii-institut",
-   2
   ],
   [
    "ЖУРмп-2406а",
@@ -476,32 +456,12 @@
    1
   ],
   [
-   "МЕНбвд-2101а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
    "МЕНбвд-2106а",
    "institut-finansov-ekonomiki-i-upravleniia",
    2
   ],
   [
    "МЕНбвд-2106а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "МЕНбвд-2106б",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "МЕНбвд-2106в",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "МЕНбвд-2107а",
    "institut-finansov-ekonomiki-i-upravleniia",
    2
   ],
@@ -547,16 +507,6 @@
   ],
   [
    "МЕНбвд-2407а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "МЕНбвп-2101а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "МЕНбвп-2106а",
    "institut-finansov-ekonomiki-i-upravleniia",
    2
   ],
@@ -821,11 +771,6 @@
    1
   ],
   [
-   "МСбдо-2607а",
-   "institut-masinostroeniia-ximii-i-energetiki",
-   1
-  ],
-  [
    "МСбп-2205а",
    null,
    2
@@ -911,17 +856,7 @@
    1
   ],
   [
-   "МТМбп-2404а",
-   "institut-bespilotnoi-aviacii-i-bespilotnyx-mobilnyx-sistem",
-   2
-  ],
-  [
    "МТМбп-2504а",
-   "institut-bespilotnoi-aviacii-i-bespilotnyx-mobilnyx-sistem",
-   2
-  ],
-  [
-   "МТМбп-2604а",
    "institut-bespilotnoi-aviacii-i-bespilotnyx-mobilnyx-sistem",
    2
   ],
@@ -942,11 +877,6 @@
   ],
   [
    "МТМм-2608а",
-   "institut-masinostroeniia-ximii-i-energetiki",
-   1
-  ],
-  [
-   "МТОа-2200а",
    "institut-masinostroeniia-ximii-i-energetiki",
    1
   ],
@@ -1221,11 +1151,6 @@
    2
   ],
   [
-   "ОНБсп-2601а",
-   "institut-prava",
-   2
-  ],
-  [
    "ОНБсп-2602а",
    "institut-prava",
    2
@@ -1234,11 +1159,6 @@
    "ОНБсп-2603а",
    "institut-prava",
    2
-  ],
-  [
-   "ОПа-2300а",
-   "gumanitarno-pedagogiceskii-institut",
-   1
   ],
   [
    "ОПа-2400а",
@@ -1891,11 +1811,6 @@
    1
   ],
   [
-   "ПОбдо-2610а",
-   "gumanitarno-pedagogiceskii-institut",
-   1
-  ],
-  [
    "ПОбз-2602а",
    "institut-kreativnyx-industrii-stroitelstva-i-arxitektury",
    2
@@ -2141,56 +2056,6 @@
    1
   ],
   [
-   "ПСХбвд-2102а",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвд-2102б",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвд-2102в",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвд-2102г",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвд-2102д",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвд-2102е",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвд-2102ж",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвд-2102з",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвд-2102и",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвд-2102к",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
    "ПСХбвд-2202а",
    "gumanitarno-pedagogiceskii-institut",
    2
@@ -2242,31 +2107,6 @@
   ],
   [
    "ПСХбвд-2402в",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвп-2102а",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвп-2102б",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвп-2102в",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвп-2102г",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХбвп-2102д",
    "gumanitarno-pedagogiceskii-institut",
    2
   ],
@@ -2407,11 +2247,6 @@
   ],
   [
    "ПСХбвп-2602а",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
-   "ПСХмвд-2304д",
    "gumanitarno-pedagogiceskii-institut",
    2
   ],
@@ -2741,11 +2576,6 @@
    2
   ],
   [
-   "ПСХмдо-2406а",
-   "gumanitarno-pedagogiceskii-institut",
-   1
-  ],
-  [
    "ПСХмдо-2506а",
    "gumanitarno-pedagogiceskii-institut",
    1
@@ -2823,11 +2653,6 @@
   [
    "СКа-2600а",
    "institut-kreativnyx-industrii-stroitelstva-i-arxitektury",
-   1
-  ],
-  [
-   "СРПа-2200а",
-   "institut-masinostroeniia-ximii-i-energetiki",
    1
   ],
   [
@@ -2911,46 +2736,6 @@
    2
   ],
   [
-   "СТРбвд-2103б",
-   null,
-   2
-  ],
-  [
-   "СТРбвд-2103в",
-   null,
-   2
-  ],
-  [
-   "СТРбвд-2103г",
-   null,
-   2
-  ],
-  [
-   "СТРбвд-2103д",
-   null,
-   2
-  ],
-  [
-   "СТРбвд-2103е",
-   null,
-   2
-  ],
-  [
-   "СТРбвд-2103ж",
-   null,
-   2
-  ],
-  [
-   "СТРбвд-2103и",
-   null,
-   2
-  ],
-  [
-   "СТРбвд-2103к",
-   null,
-   2
-  ],
-  [
    "СТРбвд-2203а",
    null,
    2
@@ -2998,31 +2783,6 @@
   [
    "СТРбвд-2403г",
    "institut-kreativnyx-industrii-stroitelstva-i-arxitektury",
-   2
-  ],
-  [
-   "СТРбвп-2103а",
-   null,
-   2
-  ],
-  [
-   "СТРбвп-2103б",
-   null,
-   2
-  ],
-  [
-   "СТРбвп-2103г",
-   null,
-   2
-  ],
-  [
-   "СТРбвп-2103е",
-   null,
-   2
-  ],
-  [
-   "СТРбвп-2103ж",
-   null,
    2
   ],
   [
@@ -3321,11 +3081,6 @@
    2
   ],
   [
-   "ТБбд-2406а",
-   "institut-inzenernoi-i-ekologiceskoi-bezopasnosti",
-   2
-  ],
-  [
    "ТБбдо-2302а",
    "institut-inzenernoi-i-ekologiceskoi-bezopasnosti",
    1
@@ -3583,11 +3338,6 @@
   [
    "ТИПНа-2600а",
    "institut-prava",
-   1
-  ],
-  [
-   "ТМа-2200а",
-   "institut-masinostroeniia-ximii-i-energetiki",
    1
   ],
   [
@@ -3886,26 +3636,6 @@
    1
   ],
   [
-   "УПбвд-2101а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "УПбвд-2101б",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "УПбвд-2101в",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "УПбвд-2101г",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
    "УПбвд-2201а",
    "institut-finansov-ekonomiki-i-upravleniia",
    2
@@ -3922,21 +3652,6 @@
   ],
   [
    "УПбвд-2401а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "УПбвп-2101а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "УПбвп-2101б",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "УПбвп-2101в",
    "institut-finansov-ekonomiki-i-upravleniia",
    2
   ],
@@ -4146,11 +3861,6 @@
    2
   ],
   [
-   "ФИЛмп-2605а",
-   "gumanitarno-pedagogiceskii-institut",
-   2
-  ],
-  [
    "ФКа-2400а",
    "institut-fiziceskoi-kultury-i-sporta",
    1
@@ -4161,18 +3871,8 @@
    1
   ],
   [
-   "ФКСа-2200а",
-   "institut-masinostroeniia-ximii-i-energetiki",
-   1
-  ],
-  [
    "ФКСа-2300а",
    "institut-masinostroeniia-ximii-i-energetiki",
-   1
-  ],
-  [
-   "ФКспо-2601а",
-   "institut-fiziceskoi-kultury-i-sporta",
    1
   ],
   [
@@ -4311,11 +4011,6 @@
    1
   ],
   [
-   "ЭКб-2205а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   1
-  ],
-  [
    "ЭКб-2305а",
    "institut-finansov-ekonomiki-i-upravleniia",
    1
@@ -4334,41 +4029,6 @@
    "ЭКб-2605а",
    "institut-finansov-ekonomiki-i-upravleniia",
    1
-  ],
-  [
-   "ЭКбвд-2101а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "ЭКбвд-2101б",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "ЭКбвд-2101в",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "ЭКбвд-2105а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "ЭКбвд-2105б",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "ЭКбвд-2106а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "ЭКбвд-2106б",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
   ],
   [
    "ЭКбвд-2201а",
@@ -4417,21 +4077,6 @@
   ],
   [
    "ЭКбвд-2406а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "ЭКбвп-2101а",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "ЭКбвп-2101б",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
-   "ЭКбвп-2101в",
    "institut-finansov-ekonomiki-i-upravleniia",
    2
   ],
@@ -4516,11 +4161,6 @@
    2
   ],
   [
-   "ЭКбвп-2405в",
-   "institut-finansov-ekonomiki-i-upravleniia",
-   2
-  ],
-  [
    "ЭКбвп-2406а",
    "institut-finansov-ekonomiki-i-upravleniia",
    2
@@ -4569,11 +4209,6 @@
    "ЭКбвп-2606а",
    "institut-finansov-ekonomiki-i-upravleniia",
    2
-  ],
-  [
-   "ЭКиСа-2200а",
-   "institut-masinostroeniia-ximii-i-energetiki",
-   1
   ],
   [
    "ЭКиСа-2400а",
@@ -4726,16 +4361,6 @@
    2
   ],
   [
-   "ЭЛбп-2404а",
-   "institut-bespilotnoi-aviacii-i-bespilotnyx-mobilnyx-sistem",
-   2
-  ],
-  [
-   "ЭЛбп-2406а",
-   "institut-bespilotnoi-aviacii-i-bespilotnyx-mobilnyx-sistem",
-   2
-  ],
-  [
    "ЭЛбп-2503а",
    "institut-masinostroeniia-ximii-i-energetiki",
    2
@@ -4837,11 +4462,6 @@
   ],
   [
    "ЭМСбп-2506а",
-   "institut-bespilotnoi-aviacii-i-bespilotnyx-mobilnyx-sistem",
-   2
-  ],
-  [
-   "ЭМСбп-2606а",
    "institut-bespilotnoi-aviacii-i-bespilotnyx-mobilnyx-sistem",
    2
   ],
@@ -5231,46 +4851,6 @@
    1
   ],
   [
-   "ЮРбвд-2102а",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвд-2102б",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвд-2102в",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвд-2102г",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвд-2103а",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвд-2103б",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвд-2103в",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвд-2103г",
-   "institut-prava",
-   2
-  ],
-  [
    "ЮРбвд-2202а",
    "institut-prava",
    2
@@ -5377,21 +4957,6 @@
   ],
   [
    "ЮРбвд-2404а",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвп-2102а",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвп-2102б",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРбвп-2103е",
    "institut-prava",
    2
   ],
@@ -5571,11 +5136,6 @@
    2
   ],
   [
-   "ЮРбвп-2404а",
-   "institut-prava",
-   2
-  ],
-  [
    "ЮРбвп-2502а",
    "institut-prava",
    2
@@ -5654,21 +5214,6 @@
    "ЮРмдо-2606а",
    "institut-prava",
    1
-  ],
-  [
-   "ЮРмп-2309б",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРмп-2310а",
-   "institut-prava",
-   2
-  ],
-  [
-   "ЮРмп-2311б",
-   "institut-prava",
-   2
   ],
   [
    "ЮРмп-2406а",
